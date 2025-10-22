@@ -1,0 +1,250 @@
+[
+    {
+        "categoryName": "beef",
+        "productName": "steak",
+        "imgPath": "images/beef/steak.png",
+        "productDes": "Juicy grilled steak – perfectly seared cuts with a rich, smoky flavor and tender bite",
+        "weight": "1000",
+        "price": 80
+    },
+    {
+        "categoryName": "seafish",
+        "productName": "fish",
+        "imgPath": "images/seafish/fish-3.png",
+        "productDes": "Fresh ocean fish – naturally sourced, tender, and rich in omega-3 nutrients",
+        "weight": "1000",
+        "price": 56
+    },
+    {
+        "categoryName": "fruit",
+        "productName": "quince",
+        "imgPath": "images/fruit/quince.png",
+        "productDes": "Fresh golden quince – aromatic fruit with a sweet-tart flavor and firm, juicy texture",
+        "weight": "1000",
+        "price": 12
+    },
+    {
+        "categoryName": "baking",
+        "productName": "cookies",
+        "imgPath": "images/baking/cookies.png",
+        "productDes": "Freshly baked cookies – soft and chewy with a rich buttery taste and sweet aroma",
+        "weight": "1000",
+        "price": 9
+    },
+    {
+        "categoryName": "vegetable",
+        "productName": "broccoli",
+        "imgPath": "images/vegetables/broccoli.png",
+        "productDes": "Premium organic broccoli seeds – fresh green Brassica oleracea variety",
+        "weight": "1000",
+        "price": 12
+    },
+    {
+        "categoryName": "baking",
+        "productName": "multigrain bread",
+        "imgPath": "images/baking/bread-6.png",
+        "productDes": "Artisan fresh bread – golden crust, soft crumb, and naturally rich flavor",
+        "weight": "1000",
+        "price": 3
+    },
+    {
+        "categoryName": "seafish",
+        "productName": "tuna fish",
+        "imgPath": "images/seafish/tuna-fish.png",
+        "productDes": "Wild-caught premium tuna fish – rich, tender fillets full of natural protein",
+        "weight": "1000",
+        "price": 120
+    },
+    {
+        "categoryName": "beef",
+        "productName": "goat meat",
+        "imgPath": "images/beef/meat-4.png",
+        "productDes": "Fresh goat meat – tender, flavorful cuts with a rich, authentic taste",
+        "weight": "1000",
+        "price": 18
+    },
+    {
+        "categoryName": "vegetable",
+        "productName": "peppers",
+        "imgPath": "images/vegetables/peppers.png",
+        "productDes": "Heirloom sweet pepper seeds – vibrant mix of red, yellow, and green",
+        "weight": "1000",
+        "price": 10
+    },
+    {
+        "categoryName": "baking",
+        "productName": "toast bread",
+        "imgPath": "images/baking/bread-5.png",
+        "productDes": "Crispy golden bread toast – lightly baked slices with a rich buttery flavor and perfect crunch",
+        "weight": "1000",
+        "price": 5
+    },
+    {
+        "categoryName": "vegetable",
+        "productName": "cucumber",
+        "imgPath": "images/vegetables/cucumber.png",
+        "productDes": "Fresh organic cucumber seeds – long green variety with smooth skin (Cucumis sativus)",
+        "weight": "1000",
+        "price": 5
+    },
+    {
+        "categoryName": "fruit",
+        "productName": "orange",
+        "imgPath": "images/fruit/orange.png",
+        "productDes": "Fresh juicy orange – sweet and tangy citrus fruit rich in vitamin C and natural flavor",
+        "weight": "1000",
+        "price": 4
+    },
+    {
+        "categoryName": "vegetable",
+        "productName": "potatoes",
+        "imgPath": "images/vegetables/potatoes.png",
+        "productDes": "High-yield organic potato tubers – golden skin with rich, earthy flavor",
+        "weight": "1000",
+        "price": 11
+    },
+    {
+        "categoryName": "beef",
+        "productName": "cow meat",
+        "imgPath": "images/beef/meat-1.png",
+        "productDes": "Fresh cow meat – tender, high-quality beef rich in flavor and protein",
+        "weight": "1000",
+        "price": 22
+    },
+    {
+        "categoryName": "fruit",
+        "productName": "berries",
+        "imgPath": "images/fruit/berries.png",
+        "productDes": "Mixed fresh berries – juicy, colorful blend of strawberries, blueberries, and raspberries bursting with sweetness",
+        "weight": "1000",
+        "price": 9
+    },
+    {
+        "categoryName": "fruit",
+        "productName": "lime",
+        "imgPath": "images/fruit/lime.png",
+        "productDes": "Fresh green lime – zesty citrus fruit with a tangy flavor and refreshing aroma",
+        "weight": "1000",
+        "price": 6
+    },
+    {
+        "categoryName": "baking",
+        "productName": "muffin chocolate",
+        "imgPath": "images/baking/muffin-chocolate.png",
+        "productDes": "Rich chocolate muffins – moist, fluffy, and loaded with deep cocoa flavor and sweetness",
+        "weight": "1000",
+        "price": 15
+    },
+    {
+        "categoryName": "beef",
+        "productName": "bison meat",
+        "imgPath": "images/beef/meat-2.png",
+        "productDes": "Premium bison meat – lean, tender cuts with rich flavor and high protein content",
+        "weight": "1000",
+        "price": 30
+    },
+    {
+        "categoryName": "seafish",
+        "productName": "discus fish",
+        "imgPath": "images/seafish/discus-fish.png",
+        "productDes": "Colorful discus fish – vibrant tropical freshwater species known for its round shape and graceful movement",
+        "weight": "1000",
+        "price": 93
+    },
+    {
+        "categoryName": "beef",
+        "productName": "boiled beef",
+        "imgPath": "images/beef/boiled-beef.png",
+        "productDes": "Tender boiled beef – slow-cooked to perfection for a rich, hearty flavor and soft texture",
+        "weight": "1000",
+        "price": 50
+    },
+    {
+        "categoryName": "seafish",
+        "productName": "sea fish",
+        "imgPath": "images/seafish/sea-fish.png",
+        "productDes": "Wild sea fish – freshly caught from clean ocean waters, rich in flavor and nutrients",
+        "weight": "1000",
+        "price": 70
+    },
+    {
+        "categoryName": "baking",
+        "productName": "muffin",
+        "imgPath": "images/baking/muffin.png",
+        "productDes": "Fluffy homemade muffins – soft, moist, and bursting with sweet bakery flavor",
+        "weight": "1000",
+        "price": 12
+    },
+    {
+        "categoryName": "vegetable",
+        "productName": "carrots",
+        "imgPath": "images/vegetables/carrots.png",
+        "productDes": "Naturally grown orange carrot seeds – crisp, sweet, and rich in vitamins (Daucus carota)",
+        "weight": "1000",
+        "price": 8
+    },
+    {
+        "categoryName": "fruit",
+        "productName": "ananas",
+        "imgPath": "images/fruit/ananas.png",
+        "productDes": "Fresh ripe ananas – juicy tropical pineapple with a sweet, tangy flavor and vibrant aroma",
+        "weight": "1000",
+        "price": 7
+    },
+    {
+        "categoryName": "fruit",
+        "productName": "apricots",
+        "imgPath": "images/fruit/apricots.png",
+        "productDes": "Fresh golden apricots – sweet, juicy fruits with a soft texture and rich aroma",
+        "weight": "1000",
+        "price": 4
+    },
+    {
+        "categoryName": "fruit",
+        "productName": "banana",
+        "imgPath": "images/fruit/banana.png",
+        "productDes": "Fresh ripe bananas – naturally sweet, creamy, and packed with energy and nutrients",
+        "weight": "1000",
+        "price": 5
+    },
+    {
+        "categoryName": "baking",
+        "productName": "sugar bread",
+        "imgPath": "images/baking/bread-3.png",
+        "productDes": "Freshly baked sugar bread – soft, sweet loaf with a golden crust and rich aroma",
+        "weight": "1000",
+        "price": 4
+    },
+    {
+        "categoryName": "fruit",
+        "productName": "watermelon",
+        "imgPath": "images/fruit/watermelon.png",
+        "productDes": "Fresh ripe watermelon – juicy, sweet fruit with vibrant red flesh and refreshing taste",
+        "weight": "1000",
+        "price": 8
+    },
+    {
+        "categoryName": "baking",
+        "productName": "bread",
+        "imgPath": "images/baking/bread-4.png",
+        "productDes": "Fresh homemade bread – soft inside with a golden, crispy crust and natural aroma",
+        "weight": "1000",
+        "price": 3
+    },
+    {
+        "categoryName": "vegetable",
+        "productName": "radish",
+        "imgPath": "images/vegetables/radish.png",
+        "productDes": "Crisp organic radish seeds – fast-growing red roots with a mild, peppery taste",
+        "weight": "1000",
+        "price": 7
+    },
+    {
+        "categoryName": "fruit",
+        "productName": "soursop",
+        "imgPath": "images/fruit/soursop.png",
+        "productDes": "Fresh soursop fruit – creamy tropical delight with a sweet, tangy flavor and soft white pulp",
+        "weight": "1000",
+        "price": 12
+    }
+]

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Market</title>
+</head>
+<body>
+    <!-- Begin Basket -->
+
+    <div class="basket">
+        <div class="main-basket">
+            <div class="close-basket"><i class="fa-solid fa-circle-xmark"></i></div>
+            <div class="total">Total : $<span></span></div>
+            <div class="purchases">
+                <div class="purchase-options">
+                    <span class="buy-btn">Purchase All</span>
+                    <span class="cancel-btn">Cancel All</span>
+                </div>
+            </div>
+            <div class="empty-basket">Empty... <i class="fa-regular fa-face-frown-open"></i></div>
+        </div>
+    </div>
+
+    <!-- End Basket -->
+
+    <div class="container-market">
+
+        <!-- Begin Home Page -->
+        <div class="home-page" id="home-page">
+            <!-- Begin Navbar -->
+            <nav class="navbar-market">
+                <div class="navbar-bar"><i class="fa-solid fa-bars"></i></div>
+                <div class="logo">
+                    <img class="logo-img" src="images/logo.png" alt="">
+                    <span class="brand"> Market</span>
+                </div>
+                <ul class="navbar-items">
+                    <li class="active"><a href="#home-page">Home</a></li>
+                    <li><a href="#catelog-page">Catelog</a></li>
+                    <li><a href="#shop-page">Shop</a></li>
+                    <li><a href="#contact-place">Contact</a></li>
+                </ul>
+                <div class="shopping">
+                    <div class="shopping-basket">
+                        <i class="fa-solid fa-shopping-cart"></i>
+                        <div class="count-products"><span>0</span></div>
+                    </div>
+                    <button class="btn">Sign Up</button>
+                </div>
+            </nav>
+            <!-- End Navbar -->
+            <!-- Begin Main Page -->
+            <div class="main-page">
+                <div class="ads">
+                    <h2 class="hook">Fastest <span class="s-delivery">Delivery</span> & Easy <span class="s-pickup">Pickup</span></h2>
+                    <a href="#shop-page" class="shop-now">Shop Now</a>
+                </div>
+                <div class="des-img"><img src="images/home-page.png" class="home-page-img"></div>
+            </div>
+            <!-- End Main Page -->
+        </div>
+        <!-- End Home Page -->
+
+        <!-- Begin Catelog Page -->
+        <div class="catlog-page" id="catelog-page">
+            <h2 class="title-catelog-page">Shop By Category</h2>
+            <div class="categories">
+                <a href="#shop-page">
+                    <div class="vegetable" data-categoryName="vegetable">
+                        <img src="images/vegetable-category.png" alt="">
+                    </div>
+                </a>
+                <a href="#shop-page">
+                    <div class="seafish" data-categoryName="seafish">
+                        <img src="images/seafish-categroy.png" alt="">
+                    </div>
+                </a>
+                <a href="#shop-page">
+                    <div class="baking" data-categoryName="baking">
+                        <img src="images/baking-catgory.png" alt="">
+                    </div>
+                </a>
+                <a href="#shop-page">
+                    <div class="beef" data-categoryName="beef">
+                        <img src="images/beef-categroy.png" alt="">
+                    </div>
+                </a>
+                <a href="#shop-page">
+                    <div class="fruit" data-categoryName="fruit">
+                        <img src="images/fruit-category.png" alt="">
+                    </div>
+                </a>
+            </div>
+        </div>
+        <!-- End Catelog Page -->
+
+        <!-- Begin Ads -->
+        <div class="market-ads">
+            <div class="ads-one">
+                <div class="ads">
+                    <h3>Everyday fresh & clean with our products</h3>
+                    <a href="#shop-page" class="shop-now">Shop Now</a>
+                </div>
+                <div class="img-ads"><img src="images/dilvery-man.png" alt=""></div>
+            </div>
+            <div class="ads-two">
+                <div class="ads">
+                    <h3>Make your breakfast healthy and easy</h3>
+                    <a href="#shop-page" class="shop-now">Shop Now</a>
+                </div>
+                <div class="img-ads"><img src="images/salat.png" alt=""></div>
+            </div>
+        </div>
+        <!-- End Ads -->
+
+        <!-- Begin Shop Page -->
+        <div class="shop-page" id="shop-page">
+            <h2 class="title-shop-page">Our Products</h2>
+            <select name="" id="" class="select-categories">
+                <option value="all">all categories</option>
+                <option value="vegetable">vegetables</option>
+                <option value="seafish">seafish</option>
+                <option value="baking">baking</option>
+                <option value="beef">beef</option>
+                <option value="fruit">fruit</option>
+            </select>
+            <div class="empty-shop">Empty... <i class="fa-regular fa-face-frown-open"></i></div>
+            <div class="products">
+            </div>
+        </div>
+        <!-- End Shop Page -->
+
+        <!-- Begin Ads -->
+        <div class="market-ads">
+            <div class="ads-three">
+                <div class="ads">
+                    <span>Oragnic Juices</span>
+                    <h3>Exclusive Brands 30%</h3>
+                    <a href="#shop-page" class="shop-now">Shop Now</a>
+                </div>
+                <div class="img-ads"><img src="images/oraginc-juice.png" alt=""></div>
+            </div>
+            <div class="ads-four">
+                <div class="ads">
+                    <span>New Arrivals</span>
+                    <h3>Super Sales Vegtables Organic</h3>
+                    <a href="#shop-page" class="shop-now">Shop Now</a>
+                </div>
+                <div class="img-ads"><img src="images/oraginc-vegetables-2.png" alt=""></div>
+            </div>
+        </div>
+    </div>
+        <!-- Begin Contact place -->
+        <div class="contact-place" id="contact-place">
+            <div class="subscribe">
+                <div class="inp-sub">
+                    <h2>Get update regulerly and best offer subscirbe us</h2>
+                    <form>
+                        <input class="field-sub"  type="email" disabled value="ahmed.samaha212@gmail.com">
+                        <input class="btn-sub" type="button" value="SUBSCRIBE">
+                    </form>
+                </div>
+                <div class="subscribe-img"><img src="images/chef.png" alt=""></div>
+            </div>
+            <div class="foot">
+                <div class="contact-us">
+                    <div class="contact-me">
+                        <div class="logo">
+                            <img class="logo-img" src="images/logo.png" alt="">
+                            <span class="brand"> Market</span>
+                        </div>
+                        <p><i class="fa-regular fa-envelope"></i> <a href="mailto:ahmed.samaha212@gmail.com">ahmed.samaha212@gmail.com</a></p>
+                        <p><i class="fa-solid fa-phone"></i> +20 102 187 5669</p>
+                        <div class="social-media">
+                            <a class="linkedin" href="https://www.linkedin.com/in/ahmed-samaha-147229354/" target="_blank">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a class="github" href="https://github.com/AhmedSamaha0" target="_blank">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a class="facebook" href="https://www.facebook.com/ahmed.samaha.1485/" target="_blank"> 
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                            <a class="instagram" href="https://www.instagram.com/ixrvz_/" target="_blank">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-details">
+                        <div class="about">
+                            <h2>About <i class="fa-solid fa-angle-down"></i></h2>
+                            <ul>
+                                <li><a href="#">About us</a></li>
+                                <li><a href="#">Recipe</a></li>
+                                <li><a href="#">Download</a></li>
+                                <li><a href="#">Contact</a></li>
+                            </ul>
+                        </div>
+                        <div class="company">
+                            <h2>Company <i class="fa-solid fa-angle-down"></i></h2>
+                            <ul>
+                                <li><a href="#">Out Recipe</a></li>
+                                <li><a href="#">Subscribe Us</a></li>
+                                <li><a href="#">FAQ</a></li>
+                            </ul>
+                        </div>
+                        <div class="support">
+                            <h2>Support <i class="fa-solid fa-angle-down"></i></h2>
+                            <ul>
+                                <li><a href="#">Account</a></li>
+                                <li><a href="#">Support center</a></li>
+                                <li><a href="#">Feedback</a></li>
+                                <li><a href="#">Accebility</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <span>copyright <i class="fa-regular fa-copyright"></i> 2025 All right reserved</span>
+                </div>
+            </div>
+        </div>
+        <!-- End Contact place -->
+    <script src="js/main.js"></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
